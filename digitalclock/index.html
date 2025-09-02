@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <h1>Digital Clock</h1>
+    <div class="container">
+       
+        <div class="clock">
+            <span class="hr">00 :
+                <h4>Hours</h4>
+            </span>
+            <span class="min">00 :
+                <h4>Min</h4>
+            </span>
+            <span class="sec">00
+                <h4>Sec</h4> </span>
+                <span></span>
+         
+        </div>
+    </div>
+    <script>
+         var h=document.querySelector(".hr")
+         var m=document.querySelector(".min")
+         var s=document.querySelector(".sec")
+        
+         setInterval(()=>{
+             var now=new Date();
+             var hrs=now.getHours();
+             var min=now.getMinutes();
+             var sec=now.getSeconds();
+             if(hrs>12){
+                hrs=hrs-12;
+             }
+             h.innerHTML=(hrs<10?"0":"")+hrs+" :";
+             m.innerHTML=+(min<10?"0":"")+min+" :";
+             s.innerHTML=(sec<10?"0":"")+sec;
+         },1000);
+       
+      
+    //   let span=document.querySelector("span");
+      
+    //   setInterval(()=>{
+    //     let current=new Date();
+    //   let time=current.toLocaleTimeString();
+    //     span.innerHTML=time;
+    //   },1000)
+         
+    </script>
+</body>
+</html>

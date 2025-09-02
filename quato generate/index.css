@@ -1,0 +1,43 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #26a654;
+}
+.container{
+   width:700px;
+   
+   position:absolute;
+   top:50%;
+   left:50%;
+   transform:translate(-50%,-50%);
+   background-color: aliceblue;
+   border:none;
+   border-radius: 10px;
+   padding: 20px;
+   font-size: 22px;
+   display:flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+}
+.author{
+    position:relative;
+    left:230px;
+    top:15px;
+    font-size: 18px;
+    font-style: italic;
+    font-family: cursive;
+}
+.btn{
+    padding:10px;
+    font-size: 18px;
+    border:none;
+    border-radius: 20px;
+    background-color: blueviolet;
+    color:white;
+    margin-top: 30px;
+}

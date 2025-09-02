@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show password</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <input type="password" class="inpt" placeholder="Enter passcode..">
+        <img src="eye-close.png" class="open">
+    </div>
+</body>
+<script>
+    var eye=document.querySelector(".open");
+    var inpt=document.querySelector(".inpt");
+    eye.addEventListener("click",()=>{
+        if(inpt.value===""){
+          alert("please enter the password first")
+        }
+        else if(inpt.type=="password"){
+            inpt.type="text";
+            eye.src="eye-open.png";
+        }else{
+            inpt.type="password"; 
+            eye.src="eye-close.png";
+        }
+    })
+</script>
+</html>

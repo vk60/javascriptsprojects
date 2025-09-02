@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RANDOM PASSWORD</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+   <div class="container">
+      <h1>Generate a</h1> 
+        <h2>Random <span class="pass">Password</span></h2> 
+        <div class="box">
+            <input type="text" class="inpt" placeholder="Generate random pass..."><span class="cpy">&#128203;</span>
+            <button class="btn">GENERATE</button>
+        </div>
+   </div> 
+</body>
+<script>
+    const btn=document.querySelector(".btn");
+    const inputs=document.querySelector(".inpt");
+    var upercase="ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+    var lowercase="abcdefghijklmnopqrstuvwxyz";
+    var cpy=document.querySelector(".cpy");
+    var number="0123456789";
+    var special="!@#$%^&*(){}|?><:"
+    var length=12;
+   //var total=upercase+lowercase+number+special;
+  
+    btn.addEventListener("click",()=>{ 
+      
+        var pass="";
+          for(var i=0;i<3;i++){
+            
+        pass+=upercase[Math.floor(Math.random()*upercase.length)]
+         pass+=lowercase[Math.floor(Math.random()*lowercase.length)]
+          pass+=number[Math.floor(Math.random()*number.length)]
+         pass+=special[Math.floor(Math.random()*special.length)]
+           
+          
+        
+     
+         }
+         inputs.value=pass;
+    })
+   cpy.addEventListener("click",()=>{
+      inputs.select();
+      document.execCommand("copy"); 
+   })
+    
+</script>
+</html>

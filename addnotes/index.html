@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADD NOTES</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <button class="btn">Create Notes</button>
+        <div class="box">
+        <!-- <p class="notes" contenteditable="true">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quia inventore assumenda provident por ro deserunt quam quae eos repellat? Ipsa expedita modi ratione in a quo provident pariatur, facilis consequuntur illo. </p>
+        <img class="imgs" src="icon.png"> -->
+    </div>
+</div>
+</body>
+<script>
+    const btn=document.querySelector(".btn");
+    const boxe=document.querySelector(".box");
+    var note=document.querySelectorAll(".notes");
+    function show(){
+        boxe.innerHTML=localStorage.getItem("note");
+    }
+    show();
+    function storagesave(){
+        localStorage.setItem("note",boxe.innerHTML);
+    }
+    btn.addEventListener("click",()=>{
+        
+        let del=document.createElement("img");
+         
+          let para=document.createElement("p");
+          para.className="notes";
+          boxe.setAttribute("contenteditable","true");
+          del.className="imgs";
+          del.src="icon.png";
+          boxe.appendChild(para).appendChild(del);
+           
+          
+
+
+    })
+    boxe.addEventListener("click",(e)=>{
+      if(e.target.tagName==="IMG"){
+        e.target.parentElement.remove();
+        storagesave();
+      }
+      else if(e.target.tagName === "P"){
+        note=document.querySelectorAll(".notes");
+        note.forEach(ele => {
+            ele.onkeyup=function(){
+                storagesave();
+            }
+        });
+        
+      }
+    })
+    document.addEventListener("keydown",event=>{
+        if(event.key==="Enter"){
+            document.execCommand("insertLineBreak")
+            event.preventDefault();
+        }
+    })
+  
+</script>
+</html>

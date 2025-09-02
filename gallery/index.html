@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body> 
+        
+    <div class="gallery">
+        
+        <img src="pic1.jpg">
+        <img src="pic2.jpg">
+        <img src="pic3.jpg">
+        
+        <img src="pic4.jpg">
+        <img src="pic5.jpg">
+        <img src="pic6.jpg">
+    
+   
+    </div>
+    <div class="btn">
+        <img src="back.png" class="back">
+        <img src="next.png" class="next">
+     
+    </div>
+  
+</body>
+<script>
+ let scrollcontainer=document.querySelector(".gallery");
+ let backbtn=document.querySelector(".back");
+ let nextbtn=document.querySelector(".next");
+   scrollcontainer.addEventListener("wheel",(e)=>{
+      e.preventDefault();
+      scrollcontainer.scrollLeft+=e.deltaY;
+      console.log(e);
+       scrollcontainer.style.scrollBehavior="auto"
+   })
+   backbtn.addEventListener("click",()=>{
+     scrollcontainer.scrollLeft+=950;
+     scrollcontainer.style.scrollBehavior="smooth"
+   })  
+   nextbtn.addEventListener("click",()=>{
+     scrollcontainer.scrollLeft-=950;
+      scrollcontainer.style.scrollBehavior="smooth"
+   })
+</script>
+</html>

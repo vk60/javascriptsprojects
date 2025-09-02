@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <h1>TEXT TO SPEECH <span>CONVERTOR</span></h1>
+    <div class="container">
+        <textarea class="inpt"   placeholder="Enter the text..."></textarea>
+        <button class="btn">Speak</button>
+    </div>
+    <script>
+         
+        let btn=document.querySelector(".btn");
+        btn.addEventListener("click",()=>{
+            const utterence=new SpeechSynthesisUtterance();
+             utterence.text=document.querySelector(".inpt").value;
+            
+          speechSynthesis.speak(utterence);
+        })
+    </script>
+</body>
+</html>

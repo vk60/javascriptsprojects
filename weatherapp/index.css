@@ -1,0 +1,130 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+ body{
+    height:100vh;
+    width:100vw;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aliceblue;
+    position:relative;
+ }
+.container{
+    padding:50px;
+    background: #1A2980;
+    background: linear-gradient(
+      to right,
+      #1A2980,#26D0CE
+    );
+     
+    height:800px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width:600px;
+    border-radius: 30px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 25px 50px -12px;
+    gap:80px;
+}
+.citys{
+  font-size: 50px;
+  color:white;
+}
+.res{
+    font-size: 90px;
+    color:rgb(255, 255, 255);
+}
+sup{
+    font-size: 60px;
+}
+ .inpt-search{
+    display:flex;
+    gap:10px;
+ }
+
+ .wind-hum{
+    display:flex;
+    flex-direction: row;
+     position:relative;
+    gap:5px;
+   
+ }
+  .sp{
+    font-size: 30px;
+    color:whitesmoke;
+    
+  }
+  .wind-hum p{
+    font-size: 18px;
+    color:whitesmoke;
+    position: relative;
+  }
+  .wind-speed{
+    display:flex;
+    gap:5px;
+    
+  }
+  .wind-speed span{
+    font-size: 30px;
+    color:whitesmoke;
+     
+  }
+  .wind-speed p{
+    font-size: 18px;
+    color:whitesmoke;
+  }
+  .all{
+    display:flex;
+      gap:130px;
+  }
+  .inpt{
+     padding:20px;
+    width:250px;
+    border-radius: 20px;
+    border:none;
+    font-size: 17px;
+  }
+  .btn{
+    padding:30px;
+    height:40px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 28px;
+    width:40px;
+    background-color: rgb(255, 255, 255);
+    border:none;
+    border-radius: 50%;
+    
+ }
+ .png{
+  height:30px;
+  width:auto;
+  
+  
+ }
+ .q{
+  position:absolute;
+  top:5px;
+ right:65px;
+ }
+ .weather{
+  display: none;
+ }
+ .head{
+  display:flex;
+   position:absolute;
+   top:70px;
+   color:rgb(75, 74, 74);
+   font-size: 70px;
+    box-shadow: ;
+   letter-spacing: 4px;
+   font-family:'Times New Roman', Times, serif;
+   text-shadow: 3px 1px 4px rgba(97, 0, 0, 1);
+ }
+ 

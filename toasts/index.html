@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toasts</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <button class=" success" onclick=show(success)>Sucess</button>
+        <button class="error" onclick=show(error)>Error</button>
+        <button class="invalid" onclick=show(invalid)>Invalid</button>
+    </div>
+    <div class="display">
+        messages are here
+    </div>
+    <script>
+        var suc=document.querySelector(".success");
+        var error=document.querySelector(".error");
+        var inv=document.querySelector(".invalid");
+        var dis=document.querySelector(".display");
+        var success="Sucessfully executed";
+        var error="Please fix the error";
+        var invalid="This is invalid message";
+        function show(mess){
+            dis.innerHTML=mess;
+         
+        }
+    </script>
+</body>
+</html>
